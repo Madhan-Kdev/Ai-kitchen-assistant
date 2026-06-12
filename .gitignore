@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# YOLO
+runs/
+
+# React Native
+mobile/node_modules/
+mobile/.expo/
+
+# VS Code
+.vscode/
